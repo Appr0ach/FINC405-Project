@@ -1,0 +1,34 @@
+﻿term,Interaction: INST,Interaction: SOE
+clirisk1,0.3537***,0.3677***
+t(clirisk1),(3.2631),(3.7289)
+ifinst,-0.0831,
+t(ifinst),(-0.1990),
+clirisk1_x_ifinst,0.1470,
+t(clirisk1_x_ifinst),(1.1044),
+SOE,,-0.4612
+t(SOE),,(-0.8810)
+clirisk1_x_SOE,,0.2103
+t(clirisk1_x_SOE),,(1.2811)
+employee,0.4021***,0.4257***
+t(employee),(4.6967),(5.0042)
+Lev,1.8126***,1.7934***
+t(Lev),(3.7084),(3.6370)
+ROA,1.7611*,2.0476**
+t(ROA),(1.7991),(2.0959)
+INV,0.4030,0.3657
+t(INV),(0.4991),(0.4524)
+Cashflow,0.4034,0.4658
+t(Cashflow),(0.5269),(0.6115)
+FIXED,2.2438***,2.2618***
+t(FIXED),(3.2132),(3.2433)
+Growth,0.2146**,0.2240**
+t(Growth),(2.0371),(2.1342)
+Indep,2.9533**,2.8798**
+t(Indep),(2.0969),(2.0454)
+Dual,-0.1696,-0.1625
+t(Dual),(-1.1294),(-1.0801)
+Observations,36151,36151
+Clusters,4787,4787
+Within R2,0.0202,0.0198
+Fixed effects,year+ind,year+ind
+Clustered by,stock,stock

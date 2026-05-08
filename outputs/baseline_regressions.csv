@@ -1,0 +1,26 @@
+﻿term,A1: no controls,A2: controls
+clirisk1,0.6403***,0.4315***
+t(clirisk1),(6.8767),(4.6358)
+employee,,0.4392***
+t(employee),,(5.1877)
+Lev,,1.8363***
+t(Lev),,(3.7487)
+ROA,,2.0323**
+t(ROA),,(2.0788)
+INV,,0.3542
+t(INV),,(0.4388)
+Cashflow,,0.4327
+t(Cashflow),,(0.5652)
+FIXED,,2.2717***
+t(FIXED),,(3.2523)
+Growth,,0.2170**
+t(Growth),,(2.0643)
+Indep,,2.8771**
+t(Indep),,(2.0426)
+Dual,,-0.2037
+t(Dual),,(-1.3565)
+Observations,36151,36151
+Clusters,4787,4787
+Within R2,0.0049,0.0195
+Fixed effects,year+ind,year+ind
+Clustered by,stock,stock
